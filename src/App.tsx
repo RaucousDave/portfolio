@@ -40,27 +40,18 @@ const socials = [
 ];
 const categories: Record<number, string> = {
   1: "Web",
-  2: "Web",
-  3: "Web",
-  4: "Web",
-  5: "Web",
-  6: "Web",
-  7: "Backend & tools",
-  8: "Backend & tools",
-  9: "Backend & tools",
-  10: "Mobile",
+  2: "Backend & tools",
+  3: "Backend & tools",
+  4: "Backend & tools",
+  5: "Mobile",
+
 };
 const captions: Record<number, string> = {
   1: "A frame for every story.",
-  2: "Creative work, center stage.",
-  3: "A digital home for a distinct voice.",
-  4: "Small habits. Real momentum.",
-  5: "Less admin. More learning.",
-  6: "One brief, a whole campaign.",
-  7: "Your terminal, with a better memory.",
-  8: "Give your APIs a speed limit.",
-  9: "Follow the request. Find the bottleneck.",
-  10: "A little progress, in your pocket.",
+  2: "Your terminal, with a better memory.",
+  3: "Give your APIs a speed limit.",
+  4: "Follow the request. Find the bottleneck.",
+  5: "A little progress, in your pocket.",
 };
 const stack = [
   { name: "NestJS", Icon: SiNestjs },

@@ -1458,3 +1458,24 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .button:active, .filter:active, .copy-button:active { transform: none; }
 }
+
+.project-5 .project-visual {
+  padding: 22px;
+  background:
+    repeating-radial-gradient(circle at 50% 85%, transparent 0 37px, #ffffff24 38px, transparent 39px 58px),
+    radial-gradient(ellipse at 50% 85%, #e1edde, #a5c3b7 65%, #88aa9e);
+}
+.project-5 .project-visual img,
+.project-5:hover .project-visual img {
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 701 / 1534;
+  object-fit: contain;
+  background: #0f141a;
+  padding: 4px;
+  border: 1px solid #596268;
+  border-radius: 14px;
+  box-shadow: 0 1px 0 1px #263330, 0 10px 16px -8px #142c2580, 0 18px 34px -12px #142c2566;
+  object-position: center;
+  transform: none;
+}
